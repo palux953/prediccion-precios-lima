@@ -1,0 +1,293 @@
+{
+  "total_registros_limpios": 5994,
+  "best_model": "Random Forest",
+  "metrics": {
+    "Regresión Lineal": {
+      "r2": 0.2726732522815969,
+      "mae": 107172.12466790016,
+      "rmse": 156389.1506224164
+    },
+    "Random Forest": {
+      "r2": 0.5907276065754028,
+      "mae": 65588.59609562538,
+      "rmse": 117313.5202485037
+    },
+    "Gradient Boosting": {
+      "r2": 0.505701848397649,
+      "mae": 77516.66069199919,
+      "rmse": 128924.76086726412
+    }
+  },
+  "district_defaults": {
+    "Ate": {
+      "latitude": -12.078545,
+      "longitude": -76.984156,
+      "supermarket": 6.0,
+      "transit_station": 6.0,
+      "hospital": 6.0,
+      "university": 6.0,
+      "school": 6.0
+    },
+    "Barranco": {
+      "latitude": -12.139338,
+      "longitude": -77.019445,
+      "supermarket": 4.0,
+      "transit_station": 4.0,
+      "hospital": 4.0,
+      "university": 4.0,
+      "school": 4.0
+    },
+    "Breña": {
+      "latitude": -12.062653,
+      "longitude": -77.050844,
+      "supermarket": 6.0,
+      "transit_station": 6.0,
+      "hospital": 6.0,
+      "university": 6.0,
+      "school": 6.0
+    },
+    "Carabayllo": {
+      "latitude": -11.862312,
+      "longitude": -77.055874,
+      "supermarket": 1.0,
+      "transit_station": 1.0,
+      "hospital": 1.0,
+      "university": 1.0,
+      "school": 1.0
+    },
+    "Cercado de lima": {
+      "latitude": -12.073674,
+      "longitude": -77.034869,
+      "supermarket": 4.0,
+      "transit_station": 4.0,
+      "hospital": 4.0,
+      "university": 4.0,
+      "school": 4.0
+    },
+    "Chorrillos": {
+      "latitude": -12.177054,
+      "longitude": -77.004208,
+      "supermarket": 2.0,
+      "transit_station": 2.0,
+      "hospital": 2.0,
+      "university": 2.0,
+      "school": 2.0
+    },
+    "Comas": {
+      "latitude": -11.920831,
+      "longitude": -77.053985,
+      "supermarket": 1.0,
+      "transit_station": 1.0,
+      "hospital": 1.0,
+      "university": 1.0,
+      "school": 1.0
+    },
+    "Independencia": {
+      "latitude": -11.996073,
+      "longitude": -77.058503,
+      "supermarket": 4.0,
+      "transit_station": 4.0,
+      "hospital": 4.0,
+      "university": 4.0,
+      "school": 4.0
+    },
+    "Jesus Maria": {
+      "latitude": -12.076901,
+      "longitude": -77.04944,
+      "supermarket": 19.0,
+      "transit_station": 19.0,
+      "hospital": 19.0,
+      "university": 19.0,
+      "school": 19.0
+    },
+    "La Molina": {
+      "latitude": -12.084947,
+      "longitude": -76.921701,
+      "supermarket": 0.0,
+      "transit_station": 0.0,
+      "hospital": 0.0,
+      "university": 0.0,
+      "school": 0.0
+    },
+    "La Victoria": {
+      "latitude": -12.085326,
+      "longitude": -77.019765,
+      "supermarket": 7.0,
+      "transit_station": 7.0,
+      "hospital": 7.0,
+      "university": 7.0,
+      "school": 7.0
+    },
+    "Lince": {
+      "latitude": -12.086926,
+      "longitude": -77.034874,
+      "supermarket": 20.0,
+      "transit_station": 20.0,
+      "hospital": 20.0,
+      "university": 20.0,
+      "school": 20.0
+    },
+    "Los Olivos": {
+      "latitude": -12.00663,
+      "longitude": -77.075405,
+      "supermarket": 7.0,
+      "transit_station": 7.0,
+      "hospital": 7.0,
+      "university": 7.0,
+      "school": 7.0
+    },
+    "Lurin": {
+      "latitude": -12.303607,
+      "longitude": -76.849776,
+      "supermarket": 0.0,
+      "transit_station": 0.0,
+      "hospital": 0.0,
+      "university": 0.0,
+      "school": 0.0
+    },
+    "Magdalena Del Mar": {
+      "latitude": -12.093603,
+      "longitude": -77.059547,
+      "supermarket": 14.0,
+      "transit_station": 14.0,
+      "hospital": 14.0,
+      "university": 14.0,
+      "school": 14.0
+    },
+    "Miraflores": {
+      "latitude": -12.124112,
+      "longitude": -77.028838,
+      "supermarket": 12.0,
+      "transit_station": 12.0,
+      "hospital": 12.0,
+      "university": 12.0,
+      "school": 12.0
+    },
+    "Pueblo Libre": {
+      "latitude": -12.077019,
+      "longitude": -77.062882,
+      "supermarket": 13.0,
+      "transit_station": 13.0,
+      "hospital": 13.0,
+      "university": 13.0,
+      "school": 13.0
+    },
+    "Puente Piedra": {
+      "latitude": -11.89573,
+      "longitude": -77.067585,
+      "supermarket": 0.0,
+      "transit_station": 0.0,
+      "hospital": 0.0,
+      "university": 0.0,
+      "school": 0.0
+    },
+    "Punta Hermosa": {
+      "latitude": -12.064818,
+      "longitude": -77.0388,
+      "supermarket": 8.0,
+      "transit_station": 8.0,
+      "hospital": 8.0,
+      "university": 8.0,
+      "school": 8.0
+    },
+    "Rimac": {
+      "latitude": -12.050211,
+      "longitude": -77.130242,
+      "supermarket": 2.0,
+      "transit_station": 2.0,
+      "hospital": 2.0,
+      "university": 2.0,
+      "school": 2.0
+    },
+    "San Bartolo": {
+      "latitude": -12.385101,
+      "longitude": -76.778871,
+      "supermarket": 4.0,
+      "transit_station": 4.0,
+      "hospital": 4.0,
+      "university": 4.0,
+      "school": 4.0
+    },
+    "San Borja": {
+      "latitude": -12.098727,
+      "longitude": -76.99242,
+      "supermarket": 5.0,
+      "transit_station": 5.0,
+      "hospital": 5.0,
+      "university": 5.0,
+      "school": 5.0
+    },
+    "San Isidro": {
+      "latitude": -12.095485,
+      "longitude": -77.029223,
+      "supermarket": 9.0,
+      "transit_station": 9.0,
+      "hospital": 9.0,
+      "university": 9.0,
+      "school": 9.0
+    },
+    "San Juan De Lurigancho": {
+      "latitude": -12.017991,
+      "longitude": -76.998477,
+      "supermarket": 4.0,
+      "transit_station": 4.0,
+      "hospital": 4.0,
+      "university": 4.0,
+      "school": 4.0
+    },
+    "San Luis": {
+      "latitude": -12.074758,
+      "longitude": -76.996145,
+      "supermarket": 6.0,
+      "transit_station": 6.0,
+      "hospital": 6.0,
+      "university": 6.0,
+      "school": 6.0
+    },
+    "San Martin De Porres": {
+      "latitude": -12.030431,
+      "longitude": -77.073625,
+      "supermarket": 3.0,
+      "transit_station": 3.0,
+      "hospital": 3.0,
+      "university": 3.0,
+      "school": 3.0
+    },
+    "San Miguel": {
+      "latitude": -12.079385,
+      "longitude": -77.093352,
+      "supermarket": 2.0,
+      "transit_station": 2.0,
+      "hospital": 2.0,
+      "university": 2.0,
+      "school": 2.0
+    },
+    "Santa Anita": {
+      "latitude": -12.052609,
+      "longitude": -76.966856,
+      "supermarket": 13.0,
+      "transit_station": 13.0,
+      "hospital": 13.0,
+      "university": 13.0,
+      "school": 13.0
+    },
+    "Santiago De Surco": {
+      "latitude": -12.122978,
+      "longitude": -76.98444,
+      "supermarket": 5.0,
+      "transit_station": 5.0,
+      "hospital": 5.0,
+      "university": 5.0,
+      "school": 5.0
+    },
+    "Surquillo": {
+      "latitude": -12.112126,
+      "longitude": -77.010432,
+      "supermarket": 6.0,
+      "transit_station": 6.0,
+      "hospital": 6.0,
+      "university": 6.0,
+      "school": 6.0
+    }
+  }
+}
